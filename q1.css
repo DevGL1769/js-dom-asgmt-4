@@ -1,0 +1,19 @@
+.input-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.number-one,
+.number-two,
+.number-result{
+    background-color: aqua;
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
