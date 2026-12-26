@@ -1,0 +1,17 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    padding: 15px;
+}
+
+.color-box{
+    background-color: aqua;
+    margin: 30px;
+    height: 300px;
+    width: 300px;
+}
