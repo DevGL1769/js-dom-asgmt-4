@@ -1,0 +1,14 @@
+body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.profile-card{
+    background-color: #b491f1;
+    color: white;
+}
+
+img{
+    height: 300px;
+}
